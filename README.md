@@ -2,6 +2,8 @@
 
 [开发资料与官方示例](docs/resources.md) · [RK3588 NPU 算子页码索引](docs/operators.md)
 
+**文档许可**　原创文档采用 [CC BY-NC 4.0](LICENSE)。非商业使用请署名并注明修改，商业使用须另行取得授权。可通过 [GitHub Issues](https://github.com/newr-xz/rk3588-baby-monitor/issues) 联系维护者，请勿公开上传婴儿影像、个人信息或商业机密。
+
 **研究与需求草案 · 2026-12-22 · 目标平台 Orange Pi 5 Pro（RK3588S）**
 
 本项目研究一个问题：完整的视觉语言模型能否在本地持续观察婴儿床，发现事先没有列入检测清单的变化，主动要求看清局部，并用简短、可核对的描述提醒看护者？
